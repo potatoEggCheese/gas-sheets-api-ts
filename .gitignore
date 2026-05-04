@@ -1,0 +1,6 @@
+.env
+.env.local
+.clasprc.json
+.clasp.json
+service-account.json
+dist/

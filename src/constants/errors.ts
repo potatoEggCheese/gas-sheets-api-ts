@@ -1,0 +1,15 @@
+export const ERROR_MESSAGES = {
+  HEADER_ROW_EMPTY: "header row is empty",
+  ID_HEADER_NOT_FOUND: "id header not found",
+  ID_NOT_FOUND_FOR_UPDATE: "id not found for update",
+  ID_REQUIRED: "id is required",
+  INTERNAL_ERROR: "internal error",
+  INVALID_JSON: "invalid json",
+  INVALID_MODE: "invalid mode",
+  RECORD_REQUIRED: "record is required",
+  REQUEST_BODY_REQUIRED: "request body is required",
+  SHEET_NOT_FOUND: "sheet not found",
+  SPREADSHEET_ID_REQUIRED: "spreadsheetId is required",
+  TABLE_REQUIRED: "table is required",
+  UNAUTHORIZED: "unauthorized",
+} as const;

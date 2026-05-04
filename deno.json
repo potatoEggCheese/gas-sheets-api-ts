@@ -1,0 +1,15 @@
+{
+  "tasks": {
+    "check": "deno check src/Code.ts",
+    "fmt": "deno fmt",
+    "test": "deno test",
+    "build": "deno bundle src/Code.ts -o dist/Code.js",
+    "push": "deno task build && clasp push",
+    "deploy": "deno task build && clasp deploy"
+  },
+  "fmt": {
+    "lineWidth": 100,
+    "semiColons": true,
+    "singleQuote": false
+  }
+}
